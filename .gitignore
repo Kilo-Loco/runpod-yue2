@@ -1,0 +1,25 @@
+# Secrets - never commit
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Flash build output / local state
+.flash/
+.runpod/
+*-artifact.tar.gz
+
+# Outputs
+outputs/
+*.mp3
+*.flac
+
+.DS_Store
+
+# Obsolete Docker/handler scaffold (superseded by Flash main.py)
+worker/

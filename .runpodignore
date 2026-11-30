@@ -1,0 +1,6 @@
+# Only main.py belongs in the Flash deployment; keep the frontend and old scaffold out.
+app.py
+yue_client.py
+worker/
+README.md
+requirements-app.txt

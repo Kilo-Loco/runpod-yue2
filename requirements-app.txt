@@ -1,0 +1,4 @@
+# Frontend (run locally). Python 3.10-3.14.
+runpod>=2.0
+streamlit>=1.40
+python-dotenv>=1.0

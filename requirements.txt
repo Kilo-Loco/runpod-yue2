@@ -1,0 +1,3 @@
+# Worker-side packages for `rp flash deploy`. Do not list runpod or streamlit here;
+# frontend dependencies live in requirements-app.txt. (YuE2 itself is in main.py.)
+soundfile
